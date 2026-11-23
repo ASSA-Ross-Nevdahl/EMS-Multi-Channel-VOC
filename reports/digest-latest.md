@@ -1,19 +1,27 @@
 # EMS VOC Radar — digest
 
-*Period: last 30 days, generated 2026-11-16 20:44 UTC*
+*Period: last 30 days, generated 2026-11-23 22:18 UTC*
 
-**364** items collected (+44 vs. prior 30 days): 0 Reddit discussions, 364 trade-press articles, 0 competitor page items.
+**286** items collected (-104 vs. prior 30 days): 0 Reddit discussions, 286 trade-press articles, 0 competitor page items.
 
-**News split:** 26 product-level (-16), 123 business-level (+41), 215 unclassified.
+**News split:** 30 product-level (-9), 71 business-level (-57), 185 unclassified.
 
 ## Product-level news (roadmap signal)
 
+- [AMAG and SIA Celebrate First 150 OSDP Training Program Graduates](https://www.securitysales.com/news/amag-sia-150-osdp-training-program-graduates/621636/) — Security Sales & Integration · 2026-11-20 — _Controllers, readers & credentials_
+- [Rapid Response Monitoring Becomes First Monitoring Center to Integrate With Resideo One](https://www.sdmmag.com/articles/106014-rapid-response-monitoring-becomes-first-monitoring-center-to-integrate-with-resideo-one) — SDM Magazine · 2026-11-19
+- [Per Mar Security Achieves SOC 2 Type II Designation, Affirms Commitment to Information Security](https://www.sdmmag.com/articles/106018-per-mar-security-achieves-soc-2-type-ii-designation-affirms-commitment-to-information-security) — SDM Magazine · 2026-11-19
+- [Genetec Introduces Security Center MCP Connector to Accelerate Physical Security Operations in Large-Scale Deployments](https://www.sdmmag.com/articles/106016-genetec-introduces-security-center-mcp-connector-to-accelerate-physical-security-operations-in-large-scale-deployments) — SDM Magazine · 2026-11-19
+- [New AI Analytics, Mobile Credential Upgrades & Security Industry’s First Reseller MCP Lead Brivo’s Q4 Product Release](https://www.sdmmag.com/articles/106015-new-ai-analytics-mobile-credential-upgrades-and-security-industrys-first-reseller-mcp-lead-brivos-q4-product-release) — SDM Magazine · 2026-11-19 — _Controllers, readers & credentials_
+- [Dormakaba Unveils New Mid-term Targets, Affirms FY27 Objectives - www.marketscreener.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlpGdDFxN1dlOXFkOVdZUGp6VjFtdjRhTHBUTmJCUmNReDJYUWhpejR4dmpNUElFbHZMZ2RZUlFSRWo4Z0lRakFmanA2ZS1rNUxiRWRZc256cmg4WHI1b0llOVppVVJLY09jRnpiTS1XeTlSSW9YZ0lXT1VjQ2liOWRWMVdwUFpNU2U2aHlVbG81N0ZaQWZtSUFXWlVweFdlT3RVX1B6TkF5VEd0eHpCczUzeTBCdw?oc=5) — dormakaba news (Google News) · 2026-11-18 — _dormakaba / RCI / BEST_
+- [Beyond the Badge: The Next Generation of Physical Identity and Access Control Management - Security Info Watch](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdk83R0dSYzAwZVREV3VJSk1nX3doUG15TXZ3RXFybFBCOTIzVWZUS1hQZ0ZzaHJqTE5TRkF4MUdfTFlGWjhHVUU5SHJYZGkwM3BYNHo4dVRZaGhuSlRVUnpobFBiYU5HSEx4b01pUzdmaHl5T2phb3p0QzV4Qm9zamMtYlVqdkd6Ymc2dFJWSk43bGhpdFRUd2ZPQlJKVm5NQXZ6eHYtYXl2X1pRa2dvS1lraTQtLTB5M1ZzeXFKa3ZjTUZ4eGxaMzJnVl9KOVFPR1BqNTJQZEZycmhjc3BMOQ?oc=5) — Security Info Watch · 2026-11-17
 - [Interface Systems Launches Retail Theft Incident Explorer Database](https://www.securitysales.com/news/interface-systems-retail-theft-incident-explorer-database/621517/) — Security Sales & Integration · 2026-11-16
 - [Honeywell Technologies Unveils Innovations That Bring More Intelligent, Autonomous Operations to Buildings](https://www.sdmmag.com/articles/106004-honeywell-technologies-unveils-innovations-that-bring-more-intelligent-autonomous-operations-to-buildings) — SDM Magazine · 2026-11-14
 - [RAD Introduces DIY Security Tower RAIA](https://www.sdmmag.com/articles/105999-rad-introduces-diy-security-tower-raia) — SDM Magazine · 2026-11-14
 - [dormakaba launches AVA Entryway Intelligence to Make Automatic Entrances More Predictable](https://www.sdmmag.com/articles/105996-dormakaba-launches-ava-entryway-intelligence-to-make-automatic-entrances-more-predictable) — SDM Magazine · 2026-11-12 — _dormakaba / RCI / BEST_
 - [Interface Systems Launches Retail Theft Incident Explorer](https://www.sdmmag.com/articles/105992-interface-systems-launches-retail-theft-incident-explorer) — SDM Magazine · 2026-11-12
 - [Abloy UK launches LifeSafety Power platform for enterprise access control systems - Data Centre Solutions](https://news.google.com/rss/articles/CBMivgFBVV95cUxPY0NYdThvVkxZR0J0TnFmTFY0T1Y0XzJhYTFWc3h1XzI4YlMtaWhOTDI0bWlnLTNRbDRDUXhfXy1OZVgtT1A2V083S3pPcGYwdlVaX1k5ZU15MFUwTHJFbHBtSEMxNTNxbTBlR2ZNazh5X1BnQnZqTVFELWU3LTB6blJxWEFXbnNlUFcyalQzRGY0SG9TZkUwSWxIRFg0VkRzck1oRmNaaXBtdUw2aUV2akJ6bDRydE9kVmVCQXpB?oc=5) — LifeSafety Power news (Google News) · 2026-11-11 — _LifeSafety Power_
+- [dormakaba launches AVA Entryway Intelligence - Security Journal Americas](https://news.google.com/rss/articles/CBMifEFVX3lxTE16QllNUmJMbFY0RF9obW9seVlweWNrZ3RVekhJMFhIbDM1TkxJejA1SHFjZ05GT2RZUnZGMzVmSFVsMVVOQmtuR0ZjYUhES1Z1QVBSZ2R5TXRMYWc1elZFRVdzSGV6cndpRzVWS1JQejUxaVh0VzhIOUVuZzk?oc=5) — dormakaba news (Google News) · 2026-11-11 — _dormakaba / RCI / BEST_
 - [Securitas Healthcare Launches MobileView RTLS Next Generation](https://www.securitysales.com/news/securitas-healthcare-mobileview-rtls-next-generation/621454/) — Security Sales & Integration · 2026-11-10
 - [Honeywell Technologies Introduces AI-Powered Building Automation, Fire Safety and Security Innovations - Security Info Watch](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOXNUYTZWNU8xQ1pGUTQtQWxjSEZwMlN5Y1lXUVdMaG03X19pZ2N2a19hRjlFQmlfalMzVDFWRXI0OGJrbEFJZDE2V2hoSTFrVEJsaFhpYlFEWXowSnJvM3oxU09STEZ2WERzdHJpLV8yVktoamFyXzYwNFRrUWxkdHAxRHAtWlE3eU1zMGVrU1RLWFQtMTR2THdCcUNvM01WTFpZSjRiOUNNN0FtSkpzdjZnRFpEWUZqQzhMS3JZLXFyX1N3dmEzNzRfLVFoN3EtVHFSSVlHakZGS1FlNlAwdnBxMFlrSjM5M1dmcUhpNkUwUGd5c28wNg?oc=5) — Security Info Watch · 2026-11-10
 - [Securitas Healthcare Introduces a New Era of RTLS Built for the Future of Healthcare Operations](https://www.sdmmag.com/articles/105988-securitas-healthcare-introduces-a-new-era-of-rtls-built-for-the-future-of-healthcare-operations) — SDM Magazine · 2026-11-10
@@ -25,39 +33,31 @@
 - [Milestone Brings Greater Video Context & Simpler Management with XProtect 2026 R2 & Arcules](https://www.sdmmag.com/articles/105962-milestone-brings-greater-video-context-and-simpler-management-with-xprotect-2026-r2-and-arcules) — SDM Magazine · 2026-11-02
 - [Pimloc Introduces Redesigned Video Editor for Faster Video & Audio Redaction](https://www.sdmmag.com/articles/105957-pimloc-introduces-redesigned-video-editor-for-faster-video-and-audio-redaction) — SDM Magazine · 2026-10-29
 - [Antaira Launches LanoSync Q-Series Industrial Network Switches Combining Precision Timing & Reliability](https://www.sdmmag.com/articles/105955-antaira-launches-lanosync-q-series-industrial-network-switches-combining-precision-timing-and-reliability) — SDM Magazine · 2026-10-29
-- [ADT Unveils Renovated North Texas Monitoring Center](https://www.sdmmag.com/articles/105951-adt-unveils-renovated-north-texas-monitoring-center) — SDM Magazine · 2026-10-29
-- [Prometheus Security Group Global Achieves UL Certification Across Zero Trust Physical Security Platform](https://www.sdmmag.com/articles/105950-prometheus-security-group-global-achieves-ul-certification-across-zero-trust-physical-security-platform) — SDM Magazine · 2026-10-28
-- [Zenitel Introduces Zenitel Connect Essential, Enterprise-Level Critical Communication for Smaller Deployments](https://www.sdmmag.com/articles/105946-zenitel-introduces-zenitel-connect-essential-enterprise-level-critical-communication-for-smaller-deployments) — SDM Magazine · 2026-10-27
-- [Top Verticals for Mobile Credentials](https://www.sdmmag.com/articles/105939-top-verticals-for-mobile-credentials) — SDM Magazine · 2026-10-26 — _Controllers, readers & credentials_
-- [SWISSTEN S-GRIP MagLock Review: A Compact and Reliable Holder for Your Navigation - Letem světem Applem](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTjR6ZlJDa3JwSmZJY2UxWEVaVjdQUUctb095S3JIY2lJMEg1T29BNTNQTjFFTFNmNk5XOHlZNGFXUE4wZGxrOV9nUWhSSmFjelJVLTlvUGR6VmJ0bnF1T2ZxYXRka3huZUZ4ZFdUZEphOUlVNkl1QnFpXzRnVmZhNWJmU2l3VlNLV1FVa1lCRFJpX0RSaF9wR29rUjV5bzNHdHVENHhSVHZCTFFQeFEtUlNuZlk1THduMF9XMmhFdXVEaFdR?oc=5) — Door hardware news (Google News) · 2026-10-26 — _Magnetic locks_
-- [NAPCO GEM-XK5 Slimline Keypad Now Available Through Distribution](https://www.securitysales.com/news/napco-gem-xk5-slimline-keypad-available/621146/) — Security Sales & Integration · 2026-10-22 — _Alarm Lock / Napco; Controllers, readers & credentials_
-- [System Surveyor Announces General Availability of AI Notetaker to Streamline Site Surveys & Automate System Design](https://www.sdmmag.com/articles/105924-system-surveyor-announces-general-availability-of-ai-notetaker-to-streamline-site-surveys-and-automate-system-design) — SDM Magazine · 2026-10-22
-- [Beyond the Door: Why Vehicle Access Belongs in the Access Control Conversation](https://www.sdmmag.com/blogs/14-sdm-blog/post/105915-beyond-the-door-why-vehicle-access-belongs-in-the-access-control-conversation) — SDM Magazine · 2026-10-19 — _Controllers, readers & credentials_
 
 ## Business-level news (competitive context)
 
-- [Guardian Alarm Expands Into Indiana With Acquisition of Indianapolis-Based Multiguard](https://www.sdmmag.com/articles/106006-guardian-alarm-expands-into-indiana-with-acquisition-of-indianapolis-based-multiguard) — SDM Magazine · 2026-11-16
-- [RapidFire Safety & Security Names Mike Shirley Vice President of Security Services](https://www.sdmmag.com/articles/106005-rapidfire-safety-and-security-names-mike-shirley-vice-president-of-security-services) — SDM Magazine · 2026-11-16
-- [D-Tools Cloud Release #104 Adds Built-In Revenue Recognition](https://www.securitysales.com/news/d-tools-cloud-release-104-built-in-revenue-recognition/621512/) — Security Sales & Integration · 2026-11-13
-- [RapidFire Names Mike Shirley Vice President of Security Services](https://www.securitysales.com/news/rapidfire-mike-shirley-vice-president-of-security-services/621495/) — Security Sales & Integration · 2026-11-13
-- [1,170,619 Allegion PLC $ALLE Shares Acquired by Russell Investments Group Ltd. - MarketBeat](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYWZwY0ZqUWZEel91eTVGS2wxTUs4dGdYNjlYYXFueTU4LVlpVW5BM3ZZSU5rQ2FtTGNoeDB2VzZKRW1GdkN6eFdQQzRCRzhNNTFFejhJUTRCZ3ZHNTl6OHVrVEtYcEZRZ054NHN1bGdqdDJkMG9MNTQwRzVYWTN4QmZ6RkFkbmNvcWtldWNGLUlyWmtxVk4tYzRueEVXN09LZHlmLTA4VUhNeE9xOVk2WlZpaUJHRzdrb1o3LTJubS1hcWJZZXc3UjNpUGtJN3JE?oc=5) — Von Duprin / Allegion news (Google News) · 2026-11-13 — _Allegion (Schlage / Von Duprin / LCN)_
-- [NSCA Unveils 2026 Excellence in Product Innovation Awards Winners](https://www.securitysales.com/news/nsca-2026-excellence-in-product-innovation-awards-winners/621484/) — Security Sales & Integration · 2026-11-12
-- [Security 101 Acquires LVSI Corporation of Springfield, Virginia](https://www.securitysales.com/news/security-101-acquires-lvsi-corporation/621481/) — Security Sales & Integration · 2026-11-12
-- [Jeremy Fromm, Security Evangelist, Mercury Security: Best Advice](https://www.securitysales.com/insights/jeremy-fromm-mercury-security-best-advice/621468/) — Security Sales & Integration · 2026-11-12
-- [Security 101 Acquires LVSI Corporation, Expands Systems Integration Capabilities & Mid-Atlantic Presence](https://www.sdmmag.com/articles/105993-security-101-acquires-lvsi-corporation-expands-systems-integration-capabilities-and-mid-atlantic-presence) — SDM Magazine · 2026-11-12
-- [Allegion PLC $ALLE Shares Acquired by Lido Advisors LLC - MarketBeat](https://news.google.com/rss/articles/CBMitgFBVV95cUxNVGF5VmR1RVRWZjJMd25KQ1laMW1WWHhUTVJSZE83RVlaVmtfenl2ZHVvOXVIUkFOM2hLRFprcGxVVlF2N1BlRzh6OExpR0hCQ1VYLUh4S2JraDBGYlRYcDdJSXRtRDN4RFplMExOa3l4SGRaNU1SMzROSzk2RGViczkySXh3eUtwUExMcEdrci1ERGVsS1hhdm1hak1jbFBidmJ0M08tY0tVRExwdktUaGNXQmFtZw?oc=5) — Von Duprin / Allegion news (Google News) · 2026-11-12 — _Allegion (Schlage / Von Duprin / LCN)_
-- [BadgePass Promotes Jeff Ivy to EVP, AI/Automation & Robbie Jefcoat to EVP, Business Services](https://www.sdmmag.com/articles/105991-badgepass-promotes-jeff-ivy-to-evp-ai-automation-and-robbie-jefcoat-to-evp-business-services) — SDM Magazine · 2026-11-12
-- [LifeSafety Power expands its distribution capabilities in EMEIA through Abloy UK - Airport Suppliers](https://news.google.com/rss/articles/CBMiywFBVV95cUxNTWZONW01ZXMyY0lNbElQUVk3Y1l0RlVXdDdEeFAyYWR4M0UxYkdTX3dYdW5IellkdE9JTmNabHZNVUFNai15ZkNWZENrWG0tOTVLdlpFWTkwWGN1SzJiaXVUbWJQUk1sc1FSWE1vdTY1cmJhUUVyQUEzV3R5NkRSM0RkN0d5bElpNGFLRm5INFZrYzl1d0lEdzJzZ293bjBwcThlU0xsUnRrX3R0c0pKazl6VWd1aS1OQ0Q1ZmJWYWppTXdiV3FEdmNsNA?oc=5) — LifeSafety Power news (Google News) · 2026-11-11 — _LifeSafety Power_
-- [Summit Access & Security Deepens Greater Philadelphia Presence With Addition of McCausland Lock Service](https://www.sdmmag.com/articles/105990-summit-access-and-security-deepens-greater-philadelphia-presence-with-addition-of-mccausland-lock-service) — SDM Magazine · 2026-11-11
-- [Anthony Rumore, Founder, Grow My Security Company: Best Advice](https://www.securitysales.com/insights/anthony-rumore-grow-my-security-company-best-advice/621445/) — Security Sales & Integration · 2026-11-10
-- [Beacon Communications Expands in Illinois With Acquisition of Low Voltage Solutions](https://www.sdmmag.com/articles/105987-beacon-communications-expands-in-illinois-with-acquisition-of-low-voltage-solutions) — SDM Magazine · 2026-11-10
+- [Meet the Winners of the 2026 SecurityInfoWatch Readers’ Choice Awards - Security Info Watch](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPallqWEZqODNMUHFHenZMYUJvLXRBVVBZZkRObWFkRnkzYlJqTUhsQVFyVU9FSEJmOHd4Nmt5WG5pM3NFVzY4S3h5ZzhKcjVIRkxFdC1DTEJwd1pDQmxGczR1QW9vN0U0WmYxYVYzbzQ0U3VBTXBncXpmWmtidHFiTW9XUFBsMkZXRGRPT3djV2UzRXlmQ1luazZRLVNkTDB1WTdydEFXUjRnaDBFSXcxRzlvaS05aWlVWEUxc0dKMkxWQQ?oc=5) — Security Info Watch · 2026-11-23
+- [Allegion Named Security Futurist for Innovation at The Fast Mode Awards 2026 - The Fast Mode](https://news.google.com/rss/articles/CBMiywFBVV95cUxObXN2OTFLY3VSQkhzYldfQXJRdGRKdVlRUFQ5U3NpeTdOWXBNU3VXUHhKVktUaXViN0pZM1h4d3Vka2Q0cUtabFRjYldVZlcxWFNZcjVwSHh3VTNWQ216NEJhczdwVHNQLXd3U2E0TUlMOWVna2RCOUI5MWl3Q0NhU2Fjc1Q0dTNHWkt1X3BFQjJ0b3FkYlViNm5NcVlpU1VJWV9zR0xrMFY1c2E0TkFJM3J4N0xMcjl3RVFfTXozc2g1ZkpuMVM5N0JLUQ?oc=5) — Von Duprin / Allegion news (Google News) · 2026-11-23 — _Allegion (Schlage / Von Duprin / LCN)_
+- [Lumana Appoints Mike McSweeney as Vice President of U.S. Channel Sales](https://www.sdmmag.com/articles/106027-lumana-appoints-mike-mcsweeney-as-vice-president-of-us-channel-sales) — SDM Magazine · 2026-11-23
+- [SAGE Integration Welcomes Hannah Inclan as Vice President of Corporate Development](https://www.sdmmag.com/articles/106026-sage-integration-welcomes-hannah-inclan-as-vice-president-of-corporate-development) — SDM Magazine · 2026-11-23
+- [SIA Announces 2026 Veterans in Security Scholarship Awardees](https://www.securitysales.com/news/sia-2026-veterans-in-security-scholarship-awardees/621617/) — Security Sales & Integration · 2026-11-20
+- [ASSA ABLOY Global Solutions Appoints Nicolas Aznar SVP, Head of Key & Asset Management](https://www.sdmmag.com/articles/106025-assa-abloy-global-solutions-appoints-nicolas-aznar-svp-head-of-key-and-asset-management) — SDM Magazine · 2026-11-20
+- [Everon Appoints Michael Sanpietro as Senior Vice President, Service](https://www.sdmmag.com/articles/106024-everon-appoints-michael-sanpietro-as-senior-vice-president-service) — SDM Magazine · 2026-11-20
+- [NAPCO Security Technologies Appoints Stephen Connor as National Accounts Manager, West](https://www.sdmmag.com/articles/106023-napco-security-technologies-appoints-stephen-connor-as-national-accounts-manager-west) — SDM Magazine · 2026-11-20 — _Alarm Lock / Napco_
+- [Everon Appoints Michael Sanpietro as Senior Vice President, Service](https://www.securitysales.com/news/everon-michael-sanpietro-senior-vice-president-service/621598/) — Security Sales & Integration · 2026-11-19
+- [TMA Honors 2026 Award Recipients at Annual Meeting](https://www.sdmmag.com/articles/106019-tma-honors-2026-award-recipients-at-annual-meeting) — SDM Magazine · 2026-11-19
+- [Jill Lemond, Vice President of Education at Evolv: Best Advice](https://www.securitysales.com/insights/jill-lemond-evolv-best-security-advice/621584/) — Security Sales & Integration · 2026-11-19
+- [Access Control’s Real Hurdles: Labor, Cost and Awareness](https://www.securitysales.com/sponsored/napco-access-control-real-hurdles-labor-cost-and-awareness/621580/) — Security Sales & Integration · 2026-11-18 — _Alarm Lock / Napco_
+- [AI #1 Video Security Investment Priority, Fewer Than 10% Ready](https://www.securitysales.com/news/ai-1-video-security-investment-priority-fewer-than-10-ready/621554/) — Security Sales & Integration · 2026-11-17
+- [Allie Copeland, Senior VP and Chief Operating Officer, ADI: Best Advice](https://www.securitysales.com/insights/allie-copeland-adi-best-security-advice/621539/) — Security Sales & Integration · 2026-11-17
+- [Yale Pro Names Clint Choate Senior Director, PRO Sales – National Accounts](https://www.sdmmag.com/articles/106008-yale-pro-names-clint-choate-senior-director-pro-sales-national-accounts) — SDM Magazine · 2026-11-17
 
 ## Mentions by product category
 
 | | mentions | vs. prior |
 |---|---:|---:|
-| Controllers, readers & credentials | 5 | -3 |
-| Magnetic locks | 1 | +1 |
+| Controllers, readers & credentials | 3 | -7 |
+| Magnetic locks | 1 | 0 |
 
 ## Own-brand mentions (HES / Securitron / Alarm Controls / Adams Rite / Control iD / LifeSafety Power)
 
@@ -70,50 +70,50 @@
 
 | | mentions | vs. prior |
 |---|---:|---:|
-| Allegion (Schlage / Von Duprin / LCN) | 168 | +67 |
-| dormakaba / RCI / BEST | 11 | -25 |
-| Alarm Lock / Napco | 5 | +5 |
+| Allegion (Schlage / Von Duprin / LCN) | 81 | -92 |
+| dormakaba / RCI / BEST | 24 | -9 |
+| Alarm Lock / Napco | 5 | +3 |
 
 ## Themes
 
 | | mentions | vs. prior |
 |---|---:|---:|
-| Wireless & smart access | 67 | +8 |
-| Pricing & availability | 12 | +3 |
-| Installation & troubleshooting | 10 | +6 |
-| Reliability & quality | 6 | +5 |
-| Compatibility & retrofit | 5 | +4 |
-| Codes & life safety | 3 | -3 |
+| Wireless & smart access | 69 | 0 |
+| Installation & troubleshooting | 9 | +4 |
+| Pricing & availability | 6 | -10 |
+| Compatibility & retrofit | 4 | +2 |
+| Codes & life safety | 3 | -4 |
+| Reliability & quality | 3 | 0 |
 
 ## Notable items
 
-- [Interface Systems Launches Retail Theft Incident Explorer Database](https://www.securitysales.com/news/interface-systems-retail-theft-incident-explorer-database/621517/) — Security Sales & Integration · 2026-11-16
-  - tags: Product; Wireless & smart access
-- [Ungoverned AI Agents Are Already Inside Your Clients’ Buildings - Security Info Watch](https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUN6WlN0SGJJdkF1Z2RiS24wS0dlT2dwYTVzYkl2YnpySlJac1hJU2E2VHRKZ1czWmFfenE3QkVTZXJzZ2VnZ3Foa2N1TXp0ZmJzanhXWHlRN2l3WjJ6Q0dIRHFlWmZBUzBCRnBQR0VNSzZEX19YWDFid3hpejNOeXRYNW10ZzF0RjBKTzB6Vml0WE5KeS1jMnpPVUdsd1R0TE04M2dwOUJ3ekk4RzdlTW03OUZFWEE?oc=5) — Security Info Watch · 2026-11-16
-  - tags: Other
-- [Fire Alarm 411: 5 Questions to Ask Before Getting into Fire Alarm Installation - Security Info Watch](https://news.google.com/rss/articles/CBMi5AFBVV95cUxPMS1XSW5pWENqbG1ZQ21hcVpNc0hIbHUxY3JfTU9yVDJaQ0F4QWxQclNuMFY2bXA5bjZsZmJqdUV3Rk9LNU54SV91c2pjb2ZBck03dllKR3Ftd3VPLWNCTlRwTHVQYjdxTzRZRGZJUWNJdzdxU1pMYXg4MjlmTmRZdTJBc1A3V3pLUVlUd0ljanhYdU1IUDRFcmtqZTJva1o2OEJSeTJsWGN2Q2JhMzZRbUpyVk8tYUtnN1daNTMtUGJxRGRHcG1fc2thQ0pKLXptak1QNC00MXhOQVpZLUZjeHBfSnY?oc=5) — Security Info Watch · 2026-11-16
-  - tags: Other; Installation & troubleshooting
-- [Guardian Alarm Expands Into Indiana With Acquisition of Indianapolis-Based Multiguard](https://www.sdmmag.com/articles/106006-guardian-alarm-expands-into-indiana-with-acquisition-of-indianapolis-based-multiguard) — SDM Magazine · 2026-11-16
-  - tags: Business; Codes & life safety
-- [November 2026 - Security Info Watch](https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OY1RaOEFxeV9XNjRaeWFnY0JLTVBqUFg2ZGMxeC0zUEpVX2FGWWpCRUw1U1FiOFA3MzhhM29ub0Z0NEZRQ1JIYkdXSUwzaE1xUUVhRFdwMGJTS1RQ?oc=5) — Security Info Watch · 2026-11-16
-  - tags: Other
-- [RapidFire Safety & Security Names Mike Shirley Vice President of Security Services](https://www.sdmmag.com/articles/106005-rapidfire-safety-and-security-names-mike-shirley-vice-president-of-security-services) — SDM Magazine · 2026-11-16
-  - tags: Business
-- [Distributors Talk Training, Tariffs & Trends](https://www.sdmmag.com/articles/105945-distributors-talk-training-tariffs-and-trends) — SDM Magazine · 2026-11-16
-  - tags: Other
-- [Allegion PLC $ALLE Stock Purchased by Aberdeen Group plc - MarketBeat](https://news.google.com/rss/articles/CBMitwFBVV95cUxQd3lNUXVUY2FnSGY3ZnBxMm52YUplTnE1SEdJeTdiSk1pUW9EOEltYWNyaG9NZ3g2ZDA2bXFQR1ZQS0ItZWY0NkNFYmNHckpqWTZCbjZ6RnlNeWF1THpNOXVWbkttcllZanZTNzVldjB6M28xT3AwVjNRVkd2TTV5RGF4bjR2MFhIVGJiT091cHdGTUNTTFZ1UVRaRFhPZWtkQmZzMDF3bHhHRGZXY0h4bU16VV91TUk?oc=5) — Von Duprin / Allegion news (Google News) · 2026-11-16
-  - tags: Allegion (Schlage / Von Duprin / LCN); Other
-- [108,154 Allegion PLC $ALLE Shares Sold by Pictet Asset Management Holding SA - MarketBeat](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMjJvV2ttY0ViMnRfOTR4clBvLWdUS3lTc1dLX3dfZDVMTnR4TnRVeHdGRFBNT05fY1VlNEFmbDFLakR4M1hwSGp3MFV6RGdlLWZTWXAybjJVbldLU2FnaXlQa0hFYVNweEI2MnVDUTY0c2F1dGQ1dGdROWs1ZzM1M25WeGdLNEZjOUxTTE93OFZ3SzBKOXJsQmNpeUExVnpidmI1bm9OWVNsSzl3elpKZUVXc0t2Yy1XM3lLYU5DTFcwOV9fanl0TXhTVU9SeWhL?oc=5) — Von Duprin / Allegion news (Google News) · 2026-11-15
-  - tags: Allegion (Schlage / Von Duprin / LCN); Other
-- [Honeywell Technologies Unveils Innovations That Bring More Intelligent, Autonomous Operations to Buildings](https://www.sdmmag.com/articles/106004-honeywell-technologies-unveils-innovations-that-bring-more-intelligent-autonomous-operations-to-buildings) — SDM Magazine · 2026-11-14
-  - tags: Product
-- [CEDIA Secures US Department of Labor Approval for National Technology Integrator Apprenticeship](https://www.sdmmag.com/articles/106003-cedia-secures-us-department-of-labor-approval-for-national-technology-integrator-apprenticeship) — SDM Magazine · 2026-11-14
+- [SAGE Integration Welcomes Inclan as VP of Corporate Development](https://www.securitysales.com/news/sage-integration-hannah-inclan-vp-corporate-development/621661/) — Security Sales & Integration · 2026-11-23
   - tags: Other; Wireless & smart access
-- [Evolv Technology’s eXpedite 3.0 Is Built Around Three Outcomes](https://www.sdmmag.com/articles/106002-evolv-technologys-expedite-30-is-built-around-three-outcomes) — SDM Magazine · 2026-11-14
+- [What Makes a Communications Network Resilient to Electronic Attack](https://www.securitysales.com/sponsored/what-makes-a-communications-network-resilient-to-electronic-attack/621655/) — Security Sales & Integration · 2026-11-23
+  - tags: Other; Wireless & smart access
+- [Meet the Winners of the 2026 SecurityInfoWatch Readers’ Choice Awards - Security Info Watch](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPallqWEZqODNMUHFHenZMYUJvLXRBVVBZZkRObWFkRnkzYlJqTUhsQVFyVU9FSEJmOHd4Nmt5WG5pM3NFVzY4S3h5ZzhKcjVIRkxFdC1DTEJwd1pDQmxGczR1QW9vN0U0WmYxYVYzbzQ0U3VBTXBncXpmWmtidHFiTW9XUFBsMkZXRGRPT3djV2UzRXlmQ1luazZRLVNkTDB1WTdydEFXUjRnaDBFSXcxRzlvaS05aWlVWEUxc0dKMkxWQQ?oc=5) — Security Info Watch · 2026-11-23
+  - tags: Business
+- [Closing the Security Gaps During the Holiday Season Staffing Surge](https://www.securitysales.com/insights/closing-security-gaps-holiday-season-staffing-surge/621649/) — Security Sales & Integration · 2026-11-23
+  - tags: Other; Wireless & smart access
+- [Effective Strategies for Connected Intercom & Entry Systems](https://www.sdmmag.com/articles/106028-effective-strategies-for-connected-intercom-and-entry-systems) — SDM Magazine · 2026-11-23
   - tags: Other
-- [Pimloc Achieves TRUSTe GDPR Program Validation From TrustArc, Reinforces Enterprise Commitment to Automated Visual Privacy & Compliance](https://www.sdmmag.com/articles/106001-pimloc-achieves-truste-gdpr-program-validation-from-trustarc-reinforces-enterprise-commitment-to-automated-visual-privacy-and-compliance) — SDM Magazine · 2026-11-14
+- [Allegion on Vertically Integrated Solutions for Access Control - Security Sales & Integration](https://news.google.com/rss/articles/CBMirwFBVV95cUxOZzlLTzZIY3MxNzVGdGpTaXlFNlNqSkJFdllDcFZrSzRYZGEtQVZZdlRDT0Q3M3dwX1A2M3QwSFRoUDBKajFlSFZ6V2RlN0NxWFRibkRYMmhTRU1nS3A4M3pBell4NnRoM0dBNDJtR1FmS2RvbThyRDBoUjVSQVY1M1k5U1hadUJTT1htaGpsVVd2d21fSmFkR09sTE9tM1NwbzdhUk9WZC12Zm5qbENF?oc=5) — Von Duprin / Allegion news (Google News) · 2026-11-23
+  - tags: Allegion (Schlage / Von Duprin / LCN); Other; Wireless & smart access
+- [Allegion on Vertically Integrated Solutions for Access Control](https://www.securitysales.com/sponsored/allegion-on-vertically-integrated-solutions-for-access-control/621489/) — Security Sales & Integration · 2026-11-23
+  - tags: Allegion (Schlage / Von Duprin / LCN); Other; Wireless & smart access
+- [Allegion Named Security Futurist for Innovation at The Fast Mode Awards 2026 - The Fast Mode](https://news.google.com/rss/articles/CBMiywFBVV95cUxObXN2OTFLY3VSQkhzYldfQXJRdGRKdVlRUFQ5U3NpeTdOWXBNU3VXUHhKVktUaXViN0pZM1h4d3Vka2Q0cUtabFRjYldVZlcxWFNZcjVwSHh3VTNWQ216NEJhczdwVHNQLXd3U2E0TUlMOWVna2RCOUI5MWl3Q0NhU2Fjc1Q0dTNHWkt1X3BFQjJ0b3FkYlViNm5NcVlpU1VJWV9zR0xrMFY1c2E0TkFJM3J4N0xMcjl3RVFfTXozc2g1ZkpuMVM5N0JLUQ?oc=5) — Von Duprin / Allegion news (Google News) · 2026-11-23
+  - tags: Allegion (Schlage / Von Duprin / LCN); Business
+- [Grand Theft Auto 6 Guide | How to Disable Store Alarms and Security Cameras - NoobFeed](https://news.google.com/rss/articles/CBMigwFBVV95cUxPUjBNSTJ0NmtINXVSa2M4a3pzRjczS1RjM0tZQ0FYMHU1MVFwSUVnUmxKakQ4TG9wNVVka29MMVY3endIb1ppLWtLNjhqcmtfdE15UWlab1FqVFcxRi1IcDlPamUxU2ZLME9yQVkwcVNpRDJCaUIzcUhEeElpSE1lZWNXaw?oc=5) — Alarm Controls news (Google News) · 2026-11-23
   - tags: Other
-- [IQSIGHT Advances Extreme-Environment Surveillance With NextGen MIC PTZ Cameras](https://www.sdmmag.com/articles/106000-iqsight-advances-extreme-environment-surveillance-with-nextgen-mic-ptz-cameras) — SDM Magazine · 2026-11-14
-  - tags: Other
-- [RAD Introduces DIY Security Tower RAIA](https://www.sdmmag.com/articles/105999-rad-introduces-diy-security-tower-raia) — SDM Magazine · 2026-11-14
-  - tags: Product
+- [Lumana Appoints Mike McSweeney as Vice President of U.S. Channel Sales](https://www.sdmmag.com/articles/106027-lumana-appoints-mike-mcsweeney-as-vice-president-of-us-channel-sales) — SDM Magazine · 2026-11-23
+  - tags: Business
+- [SAGE Integration Welcomes Hannah Inclan as Vice President of Corporate Development](https://www.sdmmag.com/articles/106026-sage-integration-welcomes-hannah-inclan-as-vice-president-of-corporate-development) — SDM Magazine · 2026-11-23
+  - tags: Business; Wireless & smart access
+- [AMAG and SIA Celebrate First 150 OSDP Training Program Graduates](https://www.securitysales.com/news/amag-sia-150-osdp-training-program-graduates/621636/) — Security Sales & Integration · 2026-11-20
+  - tags: Controllers, readers & credentials; Product; Wireless & smart access
+- [Allegion (NYSE:ALLE) Share Price, Forecast & Analysis - Stocks Down Under](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ocmhMMDlISDMzdUJ2WkRseGFaZnliczdtQWlPTlBZdHg1VFI1ZEYyRTlvMW91M2dLeTdlQUV4V1I4VlV0blJUQWNlTG85SHJCU0hQVVBhUTM?oc=5) — Von Duprin / Allegion news (Google News) · 2026-11-20
+  - tags: Allegion (Schlage / Von Duprin / LCN); Other; Pricing & availability
+- [Registration Open for ESX 2027 in Tampa, Florida June 28-July 1](https://www.securitysales.com/news/registration-open-esx-2027/621628/) — Security Sales & Integration · 2026-11-20
+  - tags: Other; Codes & life safety, Wireless & smart access
+- [Pope Leo XIV Hit By Rosary Beads: Surveillance Videos of the Week](https://www.securitysales.com/news/pope-leo-rosary-beads-surveillance-videos-week/621621/) — Security Sales & Integration · 2026-11-20
+  - tags: Other; Wireless & smart access
